@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Both mails follow one rule: never name the address, email, phone,
+         total or the customer back to the person writing. The writer supplies
+         the details and the module compares them. The greeting has no name on
+         purpose: on these tickets the customer is the owner of the quoted
+         order, not necessarily the person who wrote. -->
+    <data noupdate="1">
+
+        <record id="mail_template_identity_check" model="mail.template">
+            <field name="name">Helpdesk: Identity Check</field>
+            <field name="model_id" ref="helpdesk.model_helpdesk_ticket"/>
+            <field name="subject">Your request {{ object.ticket_ref }}: please confirm your order</field>
+            <field name="email_from">{{ object._luumos_cc_sender_email() }}</field>
+            <field name="email_to">{{ object.luumos_cc_reply_email or object.partner_email }}</field>
+            <field name="lang">{{ object.luumos_cc_lang_id.code or object.partner_id.lang }}</field>
+            <field name="auto_delete" eval="False"/>
+            <field name="body_html" type="html">
+<div>
+    <p>Hello,</p>
+    <p>Thank you for your message. Before we can help you with this order, we need to make sure it is yours: the address you are writing from is not the one on the order.</p>
+    <p>Please reply to this email with <b>two</b> of the following:</p>
+    <ul>
+        <li>the delivery address of the order (street and house number, postcode, town)</li>
+        <li>the email address the order was placed with</li>
+        <li>the phone number given with the order</li>
+        <li>the order date or the order total</li>
+    </ul>
+    <p>As soon as the details match, we will take care of your request.</p>
+    <p>Kind regards,<br/><t t-out="object.company_id.name or ''"/></p>
+</div>
+            </field>
+        </record>
+
+        <record id="mail_template_identity_failed" model="mail.template">
+            <field name="name">Helpdesk: Identity Check Failed</field>
+            <field name="model_id" ref="helpdesk.model_helpdesk_ticket"/>
+            <field name="subject">Your request {{ object.ticket_ref }}: we could not confirm your order</field>
+            <field name="email_from">{{ object._luumos_cc_sender_email() }}</field>
+            <field name="email_to">{{ object.luumos_cc_reply_email or object.partner_email }}</field>
+            <field name="lang">{{ object.luumos_cc_lang_id.code or object.partner_id.lang }}</field>
+            <field name="auto_delete" eval="False"/>
+            <field name="body_html" type="html">
+<div>
+    <p>Hello,</p>
+    <p>Thank you for your reply. Unfortunately the details you sent do not match the order, so for your security we cannot share or change anything on it yet.</p>
+    <p t-if="object.company_id.phone">The quickest way forward is to call us at <t t-out="object.company_id.phone"/>. You can also reply with two details of the order, as described in our previous message.</p>
+    <p t-else="">Please reply with two details of the order, as described in our previous message. A member of our team will also look at your request.</p>
+    <p>Kind regards,<br/><t t-out="object.company_id.name or ''"/></p>
+</div>
+            </field>
+        </record>
+
+    </data>
+</odoo>

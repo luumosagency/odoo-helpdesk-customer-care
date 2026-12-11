@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <record id="thanks_never_de" model="luumos.cc.thanks.rule">
+            <field name="name">German: something is still open</field>
+            <field name="language">German</field>
+            <field name="kind">never</field>
+            <field name="sequence">10</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(aber|jedoch|trotzdem|noch nicht|nichts|wo ist|wo bleibt|wart\w*|leider|problem\w*|frage\w*|retour\w*|rücksend\w*|rückerstatt\w*|erstatt\w*|gutschrift\w*|umtausch\w*|tausch\w*|falsch\w*|fehlt|fehlend\w*|defekt|beschädigt)\b</field>
+        </record>
+
+        <record id="thanks_never_en" model="luumos.cc.thanks.rule">
+            <field name="name">English: something is still open</field>
+            <field name="language">English</field>
+            <field name="kind">never</field>
+            <field name="sequence">20</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(but|however|not yet|still|where is|wait\w*|refund\w*|return\w*|exchange\w*|missing|wrong|broken|damaged|problem\w*|issue\w*)\b</field>
+        </record>
+
+        <record id="thanks_never_fr" model="luumos.cc.thanks.rule">
+            <field name="name">French: something is still open</field>
+            <field name="language">French</field>
+            <field name="kind">never</field>
+            <field name="sequence">30</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(mais|pas encore|toujours|où est|j'attends|attends|rembours\w*|retour\w*|échange\w*|manque\w*|cassé|abîmé|problème\w*)\b</field>
+        </record>
+
+        <record id="thanks_never_it" model="luumos.cc.thanks.rule">
+            <field name="name">Italian: something is still open</field>
+            <field name="language">Italian</field>
+            <field name="kind">never</field>
+            <field name="sequence">40</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(ma|però|non ancora|ancora|dov'è|aspett\w*|rimbors\w*|reso|cambio|manca|rotto|problem\w*)\b</field>
+        </record>
+
+        <record id="thanks_never_es" model="luumos.cc.thanks.rule">
+            <field name="name">Spanish: something is still open</field>
+            <field name="language">Spanish</field>
+            <field name="kind">never</field>
+            <field name="sequence">50</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(pero|todavía|aún no|dónde está|espero|reembols\w*|devoluci\w*|cambio|falta|roto|problem\w*)\b</field>
+        </record>
+
+        <record id="thanks_never_question_de" model="luumos.cc.thanks.rule">
+            <field name="name">German: question without a question mark</field>
+            <field name="language">German</field>
+            <field name="kind">never</field>
+            <field name="sequence">60</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(kann ich|könnte ich|können sie|könnt ihr|könnten sie|wie|wann|wo|was|warum|wieso|welche\w*|ob)\b</field>
+        </record>
+
+        <record id="thanks_never_question_en" model="luumos.cc.thanks.rule">
+            <field name="name">English: question without a question mark</field>
+            <field name="language">English</field>
+            <field name="kind">never</field>
+            <field name="sequence">70</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(can i|could i|can you|could you|do i|should i|where|when|how|what|why|which|whether)\b</field>
+        </record>
+
+        <record id="thanks_never_question_fr" model="luumos.cc.thanks.rule">
+            <field name="name">French: question without a question mark</field>
+            <field name="language">French</field>
+            <field name="kind">never</field>
+            <field name="sequence">80</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(est-ce que|puis-je|pourrais-je|pouvez-vous|où|ou est|quand|comment|pourquoi|quel\w*|combien)\b</field>
+        </record>
+
+        <record id="thanks_never_question_it" model="luumos.cc.thanks.rule">
+            <field name="name">Italian: question without a question mark</field>
+            <field name="language">Italian</field>
+            <field name="kind">never</field>
+            <field name="sequence">90</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(posso|potrei|potete|dove|quando|come|perché|perche|quale|quanto|cosa)\b</field>
+        </record>
+
+        <record id="thanks_never_question_es" model="luumos.cc.thanks.rule">
+            <field name="name">Spanish: question without a question mark</field>
+            <field name="language">Spanish</field>
+            <field name="kind">never</field>
+            <field name="sequence">100</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(puedo|podría|podria|pueden|dónde|donde|cuándo|cuando|cómo|como|por qué|por que|cuál|cual|cuánto|cuanto)\b</field>
+        </record>
+
+        <record id="thanks_de" model="luumos.cc.thanks.rule">
+            <field name="name">German: thank you</field>
+            <field name="language">German</field>
+            <field name="kind">thanks</field>
+            <field name="sequence">110</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(danke\w*|vielen dank|besten dank|herzlichen dank|merci\w*)\b</field>
+        </record>
+
+        <record id="thanks_de_confirm" model="luumos.cc.thanks.rule">
+            <field name="name">German: all sorted</field>
+            <field name="language">German</field>
+            <field name="kind">thanks</field>
+            <field name="sequence">120</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(alles gut|alles klar|hat geklappt|hat funktioniert|ist angekommen|perfekt|bestens|super)\b</field>
+        </record>
+
+        <record id="thanks_en" model="luumos.cc.thanks.rule">
+            <field name="name">English: thank you</field>
+            <field name="language">English</field>
+            <field name="kind">thanks</field>
+            <field name="sequence">130</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(thank you|thanks|thx|many thanks|cheers)\b</field>
+        </record>
+
+        <record id="thanks_en_confirm" model="luumos.cc.thanks.rule">
+            <field name="name">English: all sorted</field>
+            <field name="language">English</field>
+            <field name="kind">thanks</field>
+            <field name="sequence">140</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(all good|all sorted|that worked|it arrived|got it|perfect|great)\b</field>
+        </record>
+
+        <record id="thanks_fr" model="luumos.cc.thanks.rule">
+            <field name="name">French: thank you</field>
+            <field name="language">French</field>
+            <field name="kind">thanks</field>
+            <field name="sequence">150</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(merci\w*|parfait|c'est bon|très bien|nickel|bien reçu)\b</field>
+        </record>
+
+        <record id="thanks_it" model="luumos.cc.thanks.rule">
+            <field name="name">Italian: thank you</field>
+            <field name="language">Italian</field>
+            <field name="kind">thanks</field>
+            <field name="sequence">160</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(grazie|perfetto|tutto bene|tutto ok|ricevuto)\b</field>
+        </record>
+
+        <record id="thanks_es" model="luumos.cc.thanks.rule">
+            <field name="name">Spanish: thank you</field>
+            <field name="language">Spanish</field>
+            <field name="kind">thanks</field>
+            <field name="sequence">170</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">\b(gracias|perfecto|todo bien|recibido)\b</field>
+        </record>
+
+    </data>
+</odoo>

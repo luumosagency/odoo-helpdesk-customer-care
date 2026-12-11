@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="luumos_cc_thanks_rule_view_list" model="ir.ui.view">
+        <field name="name">luumos.cc.thanks.rule.list</field>
+        <field name="model">luumos.cc.thanks.rule</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="language"/>
+                <field name="kind"/>
+                <field name="match_type"/>
+                <field name="pattern"/>
+                <field name="hit_count" optional="show"/>
+                <field name="note" optional="hide"/>
+                <field name="active" widget="boolean_toggle" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="luumos_cc_thanks_rule_action" model="ir.actions.act_window">
+        <field name="name">Thank-You Rules</field>
+        <field name="res_model">luumos.cc.thanks.rule</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a thank-you rule</p>
+            <p>A short reply on a closed ticket stays closed when a 'Keeps
+               closed' rule matches and no 'Reopens' rule does.</p>
+        </field>
+    </record>
+</odoo>

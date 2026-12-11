@@ -1,0 +1,1438 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 03:17+0000\n"
+"PO-Revision-Date: 2026-12-11 03:17+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_spam.py:0
+msgid "%s is one of your own addresses and cannot be blocked."
+msgstr "%s è uno dei tuoi indirizzi e non può essere bloccato."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid ""
+",\n"
+"                    which is not the customer's address. Share nothing about\n"
+"                    the order until they confirm two of its details: press\n"
+"                    Send Identity Check."
+msgstr ""
+",\n"
+"                    che non è l'indirizzo del cliente. Non condividere nulla\n"
+"                    sull'ordine finché non ne conferma due dati: premi\n"
+"                    Invia verifica identità."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid ""
+".\n"
+"                    Set Kind back to Support if that is wrong."
+msgstr ""
+".\n"
+"                    Se è sbagliato, reimposta Tipo su Assistenza."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid ""
+"<b>Identity check sent.</b> Waiting for the writer to\n"
+"                    confirm two details of the order. Their reply is compared\n"
+"                    with the order automatically."
+msgstr ""
+"<b>Verifica dell'identità inviata.</b> In attesa che il mittente\n"
+"                    confermi due dati dell'ordine. La sua risposta viene confrontata\n"
+"                    automaticamente con l'ordine."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid ""
+"<b>Unverified writer.</b> This ticket was matched to the\n"
+"                    customer through an order quoted in the mail, but it was\n"
+"                    written from"
+msgstr ""
+"<b>Mittente non verificato.</b> Questo ticket è stato associato al\n"
+"                    cliente tramite un ordine citato nell'email, ma è stato\n"
+"                    scritto da"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:mail.template,body_html:helpdesk_customer_care_by_luumos.mail_template_identity_check
+msgid ""
+"<div>\n"
+"    <p>Hello,</p>\n"
+"    <p>Thank you for your message. Before we can help you with this order, we need to make sure it is yours: the address you are writing from is not the one on the order.</p>\n"
+"    <p>Please reply to this email with <b>two</b> of the following:</p>\n"
+"    <ul>\n"
+"        <li>the delivery address of the order (street and house number, postcode, town)</li>\n"
+"        <li>the email address the order was placed with</li>\n"
+"        <li>the phone number given with the order</li>\n"
+"        <li>the order date or the order total</li>\n"
+"    </ul>\n"
+"    <p>As soon as the details match, we will take care of your request.</p>\n"
+"    <p>Kind regards,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"<div>\n"
+"    <p>Ciao,</p>\n"
+"    <p>Grazie per il tuo messaggio. Prima di poterti aiutare con questo ordine, dobbiamo assicurarci che sia tuo: l'indirizzo da cui ci scrivi non è quello indicato nell'ordine.</p>\n"
+"    <p>Rispondi a questa email indicando <b>due</b> dei seguenti dati:</p>\n"
+"    <ul>\n"
+"        <li>l'indirizzo di consegna dell'ordine (via e numero civico, CAP, località)</li>\n"
+"        <li>l'indirizzo email con cui è stato effettuato l'ordine</li>\n"
+"        <li>il numero di telefono indicato nell'ordine</li>\n"
+"        <li>la data o il totale dell'ordine</li>\n"
+"    </ul>\n"
+"    <p>Non appena i dati corrispondono, ci occuperemo della tua richiesta.</p>\n"
+"    <p>Cordiali saluti,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"</div>\n"
+"            "
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:mail.template,body_html:helpdesk_customer_care_by_luumos.mail_template_identity_failed
+msgid ""
+"<div>\n"
+"    <p>Hello,</p>\n"
+"    <p>Thank you for your reply. Unfortunately the details you sent do not match the order, so for your security we cannot share or change anything on it yet.</p>\n"
+"    <p t-if=\"object.company_id.phone\">The quickest way forward is to call us at <t t-out=\"object.company_id.phone\"/>. You can also reply with two details of the order, as described in our previous message.</p>\n"
+"    <p t-else=\"\">Please reply with two details of the order, as described in our previous message. A member of our team will also look at your request.</p>\n"
+"    <p>Kind regards,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"<div>\n"
+"    <p>Ciao,</p>\n"
+"    <p>Grazie per la tua risposta. Purtroppo i dati che ci hai inviato non corrispondono all'ordine, quindi per la tua sicurezza non possiamo ancora comunicare né modificare nulla al riguardo.</p>\n"
+"    <p t-if=\"object.company_id.phone\">Il modo più rapido per procedere è chiamarci al numero <t t-out=\"object.company_id.phone\"/>. Puoi anche rispondere indicando due dati dell'ordine, come descritto nel nostro messaggio precedente.</p>\n"
+"    <p t-else=\"\">Rispondi indicando due dati dell'ordine, come descritto nel nostro messaggio precedente. Anche un membro del nostro team esaminerà la tua richiesta.</p>\n"
+"    <p>Cordiali saluti,<br/><t t-out=\"object.company_id.name or ''\"/></p>\n"
+"</div>\n"
+"            "
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "<span class=\"o_stat_text\">More Open</span>"
+msgstr "<span class=\"o_stat_text\">Altri aperti</span>"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "<span class=\"o_stat_text\">Order</span>"
+msgstr "<span class=\"o_stat_text\">Ordine</span>"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "A reply on a closed ticket longer than this always reopens it"
+msgstr "Una risposta a un ticket chiuso più lunga di così lo riapre sempre"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_res_config_settings__luumos_cc_thanks_max_chars
+msgid "A reply on a closed ticket longer than this always reopens it."
+msgstr "Una risposta a un ticket chiuso più lunga di così lo riapre sempre."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid ""
+"A reply on an unverified ticket could not be matched to the order "
+"automatically (it matched: %(details)s). Compare it with the order yourself "
+"and press Confirm Identity, or ask again. Let them supply the details: never"
+" name any of them first."
+msgstr ""
+"Non è stato possibile confrontare automaticamente con l'ordine una risposta "
+"su un ticket non verificato (dati corrispondenti: %(details)s). Confrontala "
+"tu con l'ordine e premi Conferma identità, oppure chiedi di nuovo. Lascia "
+"che sia il mittente a fornire i dati: non nominarne mai nessuno per primo."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.actions.act_window,help:helpdesk_customer_care_by_luumos.luumos_cc_thanks_rule_action
+msgid ""
+"A short reply on a closed ticket stays closed when a 'Keeps\n"
+"               closed' rule matches and no 'Reopens' rule does."
+msgstr ""
+"Un ticket chiuso che riceve una risposta breve resta chiuso se corrisponde una regola\n"
+"               'Mantiene chiuso' e nessuna regola 'Riapre'."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__active
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__active
+msgid "Active"
+msgstr "Attivo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.actions.act_window,help:helpdesk_customer_care_by_luumos.luumos_cc_noise_rule_action
+msgid "Add a noise rule"
+msgstr "Aggiungi una regola di filtro"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.actions.act_window,help:helpdesk_customer_care_by_luumos.luumos_cc_thanks_rule_action
+msgid "Add a thank-you rule"
+msgstr "Aggiungi una regola di ringraziamento"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__kind
+msgid ""
+"All 'Reopens' rules are checked first and veto. A 'Keeps closed' rule must "
+"then match for the ticket to stay closed."
+msgstr ""
+"Tutte le regole 'Riapre' vengono controllate per prime e hanno potere di "
+"veto. Poi deve corrispondere una regola 'Mantiene chiuso' perché il ticket "
+"resti chiuso."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_spam.py:0
+msgid "Also moved: %s."
+msgstr "Spostati anche: %s."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.luumos_cc_noise_rule_view_search
+msgid "Archived"
+msgstr "In archivio"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Assigned to: %s"
+msgstr "Assegnato a: %s"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.noise.rule,name:helpdesk_customer_care_by_luumos.noise_no_reply
+msgid "Automated no-reply sender"
+msgstr "Mittente automatico no-reply"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.noise.rule,name:helpdesk_customer_care_by_luumos.noise_auto_reply
+msgid "Automatic reply or out of office"
+msgstr "Risposta automatica o assenza dall'ufficio"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:helpdesk.stage,legend_blocked:helpdesk_customer_care_by_luumos.stage_not_support
+msgid "Blocked"
+msgstr "Bloccata"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__field_name__body
+msgid "Body"
+msgstr "Corpo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_can_solve
+msgid "Can Be Solved"
+msgstr "Può essere risolto"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_stage__luumos_cc_role__cancelled
+msgid "Cancelled"
+msgstr "Annullato"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_identity__pending
+msgid "Check sent"
+msgstr "Verifica inviata"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__classification
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.luumos_cc_noise_rule_view_search
+msgid "Classification"
+msgstr "Classificazione"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_noise_rule_id
+msgid "Classified By"
+msgstr "Classificato da"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Classify inbound mail that is not support"
+msgstr "Classifica le email in arrivo che non sono richieste di assistenza"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__pattern
+msgid ""
+"Compared without regard to case against the plain text of the message. Use "
+"\\b word boundaries for short words."
+msgstr ""
+"Confrontato con il testo semplice del messaggio senza distinguere maiuscole "
+"e minuscole. Per le parole brevi usa i delimitatori di parola \\b."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__pattern
+msgid ""
+"Compared without regard to case. To match a whole sender domain use 'Ends "
+"with' and include the @ (for example @example.com), so that a lookalike "
+"domain does not match."
+msgstr ""
+"Confrontato senza distinguere maiuscole e minuscole. Per individuare un "
+"intero dominio del mittente usa 'Termina con' e includi la @ (ad esempio "
+"@example.com), così un dominio simile non viene riconosciuto."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model,name:helpdesk_customer_care_by_luumos.model_res_config_settings
+msgid "Config Settings"
+msgstr "Impostazioni di configurazione"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Confirm Identity"
+msgstr "Conferma identità"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Confirm that you checked the writer against the order?"
+msgstr "Confermi di aver confrontato il mittente con l'ordine?"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__match_type__contains
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_thanks_rule__match_type__contains
+msgid "Contains"
+msgstr "Contiene"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__create_uid
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__create_uid
+msgid "Created by"
+msgstr "Creato da"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__create_date
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__create_date
+msgid "Created on"
+msgstr "Data creazione"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.ui.menu,name:helpdesk_customer_care_by_luumos.menu_luumos_cc_config
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Customer Care"
+msgstr "Servizio clienti"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model,name:helpdesk_customer_care_by_luumos.model_luumos_cc_noise_rule
+msgid "Customer Care Noise Rule"
+msgstr "Regola di filtro assistenza clienti"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_stage__luumos_cc_role
+msgid "Customer Care Role"
+msgstr "Ruolo assistenza clienti"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model,name:helpdesk_customer_care_by_luumos.model_luumos_cc_thanks_rule
+msgid "Customer Care Thank-You Rule"
+msgstr "Regola di ringraziamento assistenza clienti"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_lang_id
+msgid "Customer Language"
+msgstr "Lingua del cliente"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_order_ids
+msgid "Customer Orders"
+msgstr "Ordini del cliente"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Deliveries"
+msgstr "Consegne"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__display_name
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__match_type__endswith
+msgid "Ends with"
+msgstr "Termina con"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_en_confirm
+msgid "English: all sorted"
+msgstr "Inglese: tutto risolto"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_question_en
+msgid "English: question without a question mark"
+msgstr "Inglese: domanda senza punto interrogativo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_en
+msgid "English: something is still open"
+msgstr "Inglese: qualcosa è ancora in sospeso"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_en
+msgid "English: thank you"
+msgstr "Inglese: grazie"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__match_type__equals
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_thanks_rule__match_type__equals
+msgid "Equals"
+msgstr "Uguale a"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_question_fr
+msgid "French: question without a question mark"
+msgstr "Francese: domanda senza punto interrogativo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_fr
+msgid "French: something is still open"
+msgstr "Francese: qualcosa è ancora in sospeso"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_fr
+msgid "French: thank you"
+msgstr "Francese: grazie"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_de_confirm
+msgid "German: all sorted"
+msgstr "Tedesco: tutto risolto"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_question_de
+msgid "German: question without a question mark"
+msgstr "Tedesco: domanda senza punto interrogativo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_de
+msgid "German: something is still open"
+msgstr "Tedesco: qualcosa è ancora in sospeso"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_de
+msgid "German: thank you"
+msgstr "Tedesco: grazie"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.noise.rule,name:helpdesk_customer_care_by_luumos.noise_review_google
+msgid "Google Business Profile review"
+msgstr "Recensione Google Business Profile"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model,name:helpdesk_customer_care_by_luumos.model_helpdesk_stage
+msgid "Helpdesk Stage"
+msgstr "Fase assistenza"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model,name:helpdesk_customer_care_by_luumos.model_helpdesk_team
+msgid "Helpdesk Team"
+msgstr "Team assistenza clienti"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model,name:helpdesk_customer_care_by_luumos.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Ticket assistenza clienti"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:mail.template,name:helpdesk_customer_care_by_luumos.mail_template_identity_check
+msgid "Helpdesk: Identity Check"
+msgstr "Helpdesk: verifica dell'identità"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:mail.template,name:helpdesk_customer_care_by_luumos.mail_template_identity_failed
+msgid "Helpdesk: Identity Check Failed"
+msgstr "Helpdesk: verifica dell'identità non riuscita"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.actions.server,name:helpdesk_customer_care_by_luumos.ir_cron_close_waiting_ir_actions_server
+msgid "Helpdesk: solve tickets waiting on the customer"
+msgstr "Helpdesk: risolvi i ticket in attesa del cliente"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__hit_count
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__hit_count
+msgid "Hit Count"
+msgstr "Numero di corrispondenze"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__hit_count
+msgid "How many tickets this rule has classified."
+msgstr "Quanti ticket ha classificato questa regola."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__id
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__id
+msgid "ID"
+msgstr "ID"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_identity
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Identity"
+msgstr "Identità"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_auto_check_pending
+msgid "Identity Check Due"
+msgstr "Verifica identità da inviare"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_identity_asked_date
+msgid "Identity Check Sent On"
+msgstr "Verifica identità inviata il"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_identity_attempts
+msgid "Identity Checks Sent"
+msgstr "Verifiche identità inviate"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid ""
+"Identity check not sent automatically: %(email)s already had %(count)s in "
+"the last %(hours)s hours on other tickets, which looks like a mail loop. "
+"Send it by hand if it is a person."
+msgstr ""
+"Verifica dell'identità non inviata automaticamente: %(email)s ne ha già "
+"ricevute %(count)s nelle ultime %(hours)s ore su altri ticket, il che fa "
+"pensare a un ciclo di email. Inviala a mano se si tratta di una persona."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid ""
+"Identity check sent to %(email)s %(how)s. Waiting for two of: delivery "
+"address, order email, order phone number, order date or total."
+msgstr ""
+"Verifica dell'identità inviata a %(email)s %(how)s. In attesa di due tra: "
+"indirizzo di consegna, email dell'ordine, numero di telefono dell'ordine, "
+"data o totale dell'ordine."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid "Identity confirmed by %s against the order."
+msgstr "Identità confermata da %s confrontandola con l'ordine."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_search
+msgid "Identity to Check"
+msgstr "Identità da verificare"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid ""
+"Identity verified automatically against %(order)s. The reply matched: "
+"%(details)s."
+msgstr ""
+"Identità verificata automaticamente con %(order)s. Dati corrispondenti nella"
+" risposta: %(details)s."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:helpdesk.stage,legend_normal:helpdesk_customer_care_by_luumos.stage_not_support
+msgid "In Progress"
+msgstr "In corso"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_stage__luumos_cc_role__in_progress
+msgid "In progress"
+msgstr "In corso"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_question_it
+msgid "Italian: question without a question mark"
+msgstr "Italiano: domanda senza punto interrogativo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_it
+msgid "Italian: something is still open"
+msgstr "Italiano: qualcosa è ancora in sospeso"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_it
+msgid "Italian: thank you"
+msgstr "Italiano: grazie"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.noise.rule,name:helpdesk_customer_care_by_luumos.noise_review_judgeme
+msgid "Judge.me review notification"
+msgstr "Notifica di recensione Judge.me"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_thanks_rule__kind__thanks
+msgid "Keeps closed"
+msgstr "Mantiene chiuso"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_kind
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__kind
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_search
+msgid "Kind"
+msgstr "Tipo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__language
+msgid ""
+"Label only. Every rule is tried on every message, because customers mix "
+"languages."
+msgstr ""
+"Solo un'etichetta. Ogni regola viene provata su ogni messaggio, perché i "
+"clienti mescolano le lingue."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__language
+msgid "Language"
+msgstr "Lingua"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_last_reply_date
+msgid "Last Customer Message"
+msgstr "Ultimo messaggio del cliente"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__write_uid
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__write_uid
+msgid "Last Updated by"
+msgstr "Ultimo aggiornamento di"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__write_date
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__write_date
+msgid "Last Updated on"
+msgstr "Ultimo aggiornamento il"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_res_config_settings__luumos_cc_thanks_max_chars
+msgid "Longest Thank-You (Characters)"
+msgstr "Ringraziamento più lungo (caratteri)"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_team_view_form
+msgid "Mail a noise rule classifies as not support is moved to this team"
+msgstr ""
+"Le email che una regola di filtro classifica come non assistenza vengono "
+"spostate in questo team"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_helpdesk_team__luumos_cc_is_sink
+msgid ""
+"Mail classified as non-support by a noise rule (notifications, newsletters, "
+"vendor mail, phishing, spam) is moved to this team unless the rule names a "
+"team of its own. Give it no SLA and no rating, so none of that mail counts "
+"in the reports."
+msgstr ""
+"Le email classificate come non assistenza da una regola di filtro "
+"(notifiche, newsletter, email di fornitori, phishing, spam) vengono spostate"
+" in questo team, a meno che la regola non indichi un proprio team. Non "
+"assegnargli SLA né valutazioni, così nessuna di queste email conta nei "
+"report."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.actions.act_window,help:helpdesk_customer_care_by_luumos.luumos_cc_noise_rule_action
+msgid ""
+"Mail matching a rule is moved out of the support queue when it\n"
+"               arrives. The first matching rule wins."
+msgstr ""
+"Le email che corrispondono a una regola vengono tolte dalla coda di assistenza\n"
+"               all'arrivo. Vale la prima regola che corrisponde."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid ""
+"Mail the identity check as soon as a ticket is matched to an order quoted by"
+" someone writing from another address"
+msgstr ""
+"Invia la verifica dell'identità non appena un ticket viene associato a un "
+"ordine citato da qualcuno che scrive da un altro indirizzo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Mail the writer a request for two details of the order?"
+msgstr "Inviare al mittente una richiesta di due dati dell'ordine?"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_spam.py:0
+msgid "Marked as spam by %(user)s on ticket %(ref)s."
+msgstr "Segnalato come spam da %(user)s nel ticket %(ref)s."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_spam.py:0
+msgid ""
+"Marked as spam by %(user)s. Mail from %(pattern)s now goes to the non-"
+"support inbox (noise rule \"%(rule)s\"). To undo, archive the rule and set "
+"Kind back to Support."
+msgstr ""
+"Segnalato come spam da %(user)s. Le email da %(pattern)s ora finiscono nella"
+" casella non assistenza (regola di filtro \"%(rule)s\"). Per annullare, "
+"archivia la regola e reimposta Tipo su Assistenza."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_kind__marketing
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__classification__marketing
+msgid "Marketing / cold outreach"
+msgstr "Marketing / contatti a freddo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__field_name
+msgid "Match On"
+msgstr "Confronta con"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__match_type
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__match_type
+msgid "Match Type"
+msgstr "Tipo di corrispondenza"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_identity__matched
+msgid "Matched"
+msgstr "Corrispondente"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_identity
+msgid ""
+"Matched: the writer's address is the customer's. Unverified: the ticket was "
+"matched to the customer through an order quoted in the mail, from another "
+"address; share nothing about the order yet. Check sent: the writer was asked"
+" to confirm two details of the order. Verified: they did, or an agent "
+"confirmed it."
+msgstr ""
+"Corrispondente: l'indirizzo del mittente è quello del cliente. Non "
+"verificato: il ticket è stato associato al cliente tramite un ordine citato "
+"nell'email, da un altro indirizzo; non condividere ancora nulla sull'ordine."
+" Verifica inviata: al mittente è stato chiesto di confermare due dati "
+"dell'ordine. Verificato: lo ha fatto, oppure un operatore lo ha confermato."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_verify_failed_sent
+msgid "Mismatch Mail Sent"
+msgstr "E-mail di mancata corrispondenza inviata"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Move this ticket out of support and block its sender?"
+msgstr "Togliere questo ticket dall'assistenza e bloccarne il mittente?"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__team_id
+msgid "Move to Team"
+msgstr "Sposta nel team"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__name
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_stage__luumos_cc_role__new
+msgid "New"
+msgstr "Nuovo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.actions.act_window,name:helpdesk_customer_care_by_luumos.luumos_cc_noise_rule_action
+#: model:ir.ui.menu,name:helpdesk_customer_care_by_luumos.menu_luumos_cc_noise_rules
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Noise Rules"
+msgstr "Regole di filtro"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:helpdesk.team,name:helpdesk_customer_care_by_luumos.team_non_support
+msgid "Non-Support"
+msgstr "Non assistenza"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_team__luumos_cc_is_sink
+msgid "Non-Support Inbox"
+msgstr "Casella non assistenza"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:helpdesk.stage,name:helpdesk_customer_care_by_luumos.stage_not_support
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_search
+msgid "Not Support"
+msgstr "Non assistenza"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__note
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__note
+msgid "Note"
+msgstr "Nota"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_related_ticket_count
+msgid "Number of Other Open Tickets"
+msgstr "Numero di altri ticket aperti"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_sale_order__luumos_cc_open_ticket_count
+msgid "Open Tickets"
+msgstr "Ticket aperti"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_related_ticket_ids
+msgid ""
+"Open support tickets of the same customer created around the same time as "
+"this one."
+msgstr ""
+"Ticket di assistenza aperti dello stesso cliente creati più o meno nello "
+"stesso momento di questo."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_res_config_settings__luumos_cc_related_window_hours
+msgid ""
+"Open tickets of the same customer created this many hours before or after a "
+"ticket are shown on it."
+msgstr ""
+"In un ticket vengono mostrati i ticket aperti dello stesso cliente creati "
+"fino a questo numero di ore prima o dopo."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket.py:0
+msgid "Order"
+msgstr "Ordine"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_delivery_ids
+msgid "Order Deliveries"
+msgstr "Consegne dell'ordine"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_return_ids
+msgid "Order Returns"
+msgstr "Resi dell'ordine"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Orders"
+msgstr "Ordini"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_noted_order_ids
+msgid "Orders Told About This Ticket"
+msgstr "Ordini informati di questo ticket"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_related.py:0
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_related_ticket_ids
+msgid "Other Open Tickets"
+msgstr "Altri ticket aperti"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__pattern
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__pattern
+msgid "Pattern"
+msgstr "Criterio"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_kind__phishing
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__classification__phishing
+msgid "Phishing"
+msgstr "Phishing"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.noise.rule,name:helpdesk_customer_care_by_luumos.noise_phishing_account
+msgid "Phishing: account or payment scare"
+msgstr "Phishing: falso allarme su account o pagamento"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:helpdesk.stage,legend_done:helpdesk_customer_care_by_luumos.stage_not_support
+msgid "Ready"
+msgstr "Pronta"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Recognise thank-you replies on closed tickets"
+msgstr "Riconosci le risposte di ringraziamento sui ticket chiusi"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__sale_order_id
+msgid "Ref. Sales Order"
+msgstr "Rif. ordine di vendita"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__match_type__regex
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_thanks_rule__match_type__regex
+msgid "Regular expression"
+msgstr "Espressione regolare"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Related Tickets"
+msgstr "Ticket correlati"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_res_config_settings__luumos_cc_related_window_hours
+msgid "Related Tickets Window (Hours)"
+msgstr "Intervallo ticket correlati (ore)"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_stage__luumos_cc_role__reopened
+msgid "Reopened"
+msgstr "Riaperto"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_thanks_rule__kind__never
+msgid "Reopens"
+msgstr "Riapre"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Returns"
+msgstr "Resi"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_kind__review
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__classification__review
+msgid "Review notification"
+msgstr "Notifica di recensione"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Rules"
+msgstr "Regole"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.noise.rule,name:helpdesk_customer_care_by_luumos.noise_seo_outreach
+msgid "SEO and backlink outreach"
+msgstr "Proposte SEO e backlink"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model,name:helpdesk_customer_care_by_luumos.model_sale_order
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Sales Order"
+msgstr "Ordine di vendita"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid ""
+"Saved %(phone)s as the phone number of %(name)s: the contact had none and "
+"the identity check passed on other details."
+msgstr ""
+"%(phone)s salvato come numero di telefono di %(name)s: il contatto non ne "
+"aveva uno e la verifica dell'identità è riuscita con altri dati."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Send Identity Check"
+msgstr "Invia verifica identità"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_res_config_settings__luumos_cc_auto_identity_check
+msgid "Send Identity Checks Automatically"
+msgstr "Invia automaticamente le verifiche dell'identità"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__field_name__email_from
+msgid "Sender"
+msgstr "Mittente"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__sequence
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__sequence
+msgid "Sequence"
+msgstr "Sequenza"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.actions.act_window,name:helpdesk_customer_care_by_luumos.luumos_cc_settings_action
+#: model:ir.ui.menu,name:helpdesk_customer_care_by_luumos.menu_luumos_cc_settings
+msgid "Settings"
+msgstr "Impostazioni"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Show the customer's other open tickets created within this many hours"
+msgstr ""
+"Mostra gli altri ticket aperti del cliente creati entro questo numero di ore"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Solve"
+msgstr "Risolvi"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_res_config_settings__luumos_cc_waiting_close_days
+msgid "Solve After (Days Waiting on Customer)"
+msgstr "Risolvi dopo (giorni in attesa del cliente)"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid ""
+"Solve tickets waiting on the customer after this many days without an answer"
+" (0 = never)"
+msgstr ""
+"Risolvi i ticket in attesa del cliente dopo questo numero di giorni senza "
+"risposta (0 = mai)"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_stage__luumos_cc_role__solved
+msgid "Solved"
+msgstr "Risolto"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_inbound.py:0
+msgid ""
+"Solved automatically: waiting on the customer for %s days without an answer."
+" A reply from them reopens it."
+msgstr ""
+"Risolto automaticamente: in attesa del cliente da %s giorni senza risposta. "
+"Una sua risposta lo riapre."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_kind__spam
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__classification__spam
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "Spam"
+msgstr "Spam"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_spam.py:0
+msgid "Spam: %s"
+msgstr "Spam: %s"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_question_es
+msgid "Spanish: question without a question mark"
+msgstr "Spagnolo: domanda senza punto interrogativo"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_never_es
+msgid "Spanish: something is still open"
+msgstr "Spagnolo: qualcosa è ancora in sospeso"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.thanks.rule,name:helpdesk_customer_care_by_luumos.thanks_es
+msgid "Spanish: thank you"
+msgstr "Spagnolo: grazie"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Stage: %s"
+msgstr "Fase: %s"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.ui.menu,name:helpdesk_customer_care_by_luumos.menu_luumos_cc_stages
+msgid "Stages and Roles"
+msgstr "Fasi e ruoli"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__field_name__subject
+msgid "Subject"
+msgstr "Oggetto"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_kind__support
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_search
+msgid "Support"
+msgstr "Assistenza"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_kind
+msgid ""
+"Support is a customer asking something. Every other kind is mail that is not"
+" support, moved out of the agents' queue by a noise rule or the Spam button."
+msgstr ""
+"Assistenza è un cliente che chiede qualcosa. Ogni altro tipo è un'email che "
+"non è assistenza, tolta dalla coda degli operatori da una regola di filtro o"
+" dal pulsante Spam."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_kind__notification
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__classification__notification
+msgid "System notification"
+msgstr "Notifica di sistema"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_solve.py:0
+msgid ""
+"Team %s has no stage with the Solved role. Set the role on its Solved stage "
+"under Helpdesk > Configuration > Customer Care > Stages and Roles."
+msgstr ""
+"Il team %s non ha nessuna fase con il ruolo Risolto. Imposta il ruolo sulla "
+"sua fase di risoluzione in Assistenza clienti > Configurazione > Servizio "
+"clienti > Fasi e ruoli."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Team: %s"
+msgstr "Team: %s"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Thank-You Replies"
+msgstr "Risposte di ringraziamento"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.actions.act_window,name:helpdesk_customer_care_by_luumos.luumos_cc_thanks_rule_action
+#: model:ir.ui.menu,name:helpdesk_customer_care_by_luumos.menu_luumos_cc_thanks_rules
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Thank-You Rules"
+msgstr "Regole di ringraziamento"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_reply_email
+msgid ""
+"The address this ticket arrived from. It can differ from the customer's "
+"address when the ticket was matched to an order quoted in the mail."
+msgstr ""
+"L'indirizzo da cui è arrivato questo ticket. Può essere diverso "
+"dall'indirizzo del cliente quando il ticket è stato associato a un ordine "
+"citato nell'email."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_inbound.py:0
+msgid "The customer replied with a thank-you; the ticket stays closed."
+msgstr "Il cliente ha risposto con un ringraziamento; il ticket resta chiuso."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_translate.py:0
+msgid ""
+"The customer's language is unknown: the ticket has no mail from them and no "
+"Customer Language."
+msgstr ""
+"La lingua del cliente è sconosciuta: il ticket non contiene sue email e non "
+"ha una Lingua del cliente."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_order_ids
+msgid "The customer's latest orders and every order quoted in the mail."
+msgstr ""
+"Gli ordini più recenti del cliente e tutti gli ordini citati nell'email."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid "The identity check mail template is missing."
+msgstr "Manca il modello email per la verifica dell'identità."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_lang_id
+msgid ""
+"The language the customer wrote in, or their contact's language when the "
+"message was too short to tell."
+msgstr ""
+"La lingua in cui ha scritto il cliente, oppure la lingua del suo contatto "
+"quando il messaggio era troppo breve per capirlo."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_noise_rule_id
+msgid ""
+"The rule that classified this ticket, so a wrong classification can be fixed"
+" at its source."
+msgstr ""
+"La regola che ha classificato questo ticket, così una classificazione "
+"sbagliata può essere corretta alla fonte."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid ""
+"They have been asked %s times: call them or close the ticket instead of "
+"mailing again."
+msgstr ""
+"Il dato è stato richiesto %s volte: telefona al mittente o chiudi il ticket "
+"invece di scrivere di nuovo."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-javascript
+#: code:addons/helpdesk_customer_care_by_luumos/static/src/js/translate_to_customer.js:0
+msgid "This is already in %s."
+msgstr "Il testo è già in %s."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.helpdesk_ticket_view_form
+msgid "This is not a support request: it was classified as"
+msgstr "Questa non è una richiesta di assistenza: è stata classificata come"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid ""
+"This ticket has no address to write to. Ask the customer on the channel the "
+"ticket came from."
+msgstr ""
+"Questo ticket non ha un indirizzo a cui scrivere. Chiedi al cliente tramite "
+"il canale da cui è arrivato il ticket."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_spam.py:0
+msgid ""
+"This ticket has no sender address, so there is nobody to block. Set its Kind"
+" by hand."
+msgstr ""
+"Questo ticket non ha un indirizzo del mittente, quindi non c'è nessuno da "
+"bloccare. Imposta il Tipo a mano."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Ticket Life Cycle"
+msgstr "Ciclo di vita del ticket"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Ticket cancelled"
+msgstr "Ticket annullato"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Ticket closed: not a customer request"
+msgstr "Ticket chiuso: non è una richiesta del cliente"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Ticket linked"
+msgstr "Ticket collegato"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Ticket moved to another order"
+msgstr "Ticket spostato su un altro ordine"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Ticket opened"
+msgstr "Ticket aperto"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Ticket reopened"
+msgstr "Ticket riaperto"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+msgid "Ticket solved"
+msgstr "Ticket risolto"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_orders.py:0
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_sale_order__luumos_cc_ticket_count
+msgid "Tickets"
+msgstr "Ticket"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.sale_order_view_form
+msgid "Tickets ("
+msgstr "Ticket ("
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_res_config_settings__luumos_cc_waiting_close_days
+msgid ""
+"Tickets in a stage with the role 'Waiting on the customer' are solved with a"
+" note after this many days without an answer. 0 switches this off."
+msgstr ""
+"I ticket in una fase con il ruolo 'In attesa del cliente' vengono risolti "
+"con una nota dopo questo numero di giorni senza risposta. 0 disattiva la "
+"funzione."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid ""
+"Told %s the details did not match. Sent once: a reply to it will not send "
+"another."
+msgstr ""
+"Comunicato a %s che i dati non corrispondono. Inviato una sola volta: una "
+"risposta a questo messaggio non ne invierà un altro."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-javascript
+#: code:addons/helpdesk_customer_care_by_luumos/static/src/xml/translate_to_customer.xml:0
+msgid "Translate to Customer"
+msgstr "Traduci per il cliente"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-javascript
+#: code:addons/helpdesk_customer_care_by_luumos/static/src/xml/translate_to_customer.xml:0
+msgid "Translate to the customer's language"
+msgstr "Traduci nella lingua del cliente"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-javascript
+#: code:addons/helpdesk_customer_care_by_luumos/static/src/js/translate_to_customer.js:0
+msgid "Translated to %s. Read it before you send it."
+msgstr "Tradotto in %s. Rileggilo prima di inviarlo."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_translate.py:0
+msgid ""
+"Translation is not set up: add a Google Translate key in Settings > Discuss."
+msgstr ""
+"La traduzione non è configurata: aggiungi una chiave Google Translate in "
+"Impostazioni > Comunicazioni."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:luumos.cc.noise.rule,name:helpdesk_customer_care_by_luumos.noise_review_trustpilot
+msgid "Trustpilot review notification"
+msgstr "Notifica di recensione Trustpilot"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-javascript
+#: code:addons/helpdesk_customer_care_by_luumos/static/src/xml/translate_to_customer.xml:0
+msgid "Undo Translation"
+msgstr "Annulla traduzione"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-javascript
+#: code:addons/helpdesk_customer_care_by_luumos/static/src/xml/translate_to_customer.xml:0
+msgid "Undo the translation"
+msgstr "Annulla la traduzione"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_identity__unverified
+msgid "Unverified"
+msgstr "Non verificato"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_kind__vendor
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__luumos_cc_noise_rule__classification__vendor
+msgid "Vendor / supplier"
+msgstr "Fornitore / venditore"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_ticket__luumos_cc_identity__verified
+msgid "Verified"
+msgstr "Verificato"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid "Verify identity"
+msgstr "Verifica identità"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_stage__luumos_cc_role__waiting_other
+msgid "Waiting on a third party"
+msgstr "In attesa di terzi"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.res_config_settings_view_form
+msgid "Waiting on the Customer"
+msgstr "In attesa del cliente"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields.selection,name:helpdesk_customer_care_by_luumos.selection__helpdesk_stage__luumos_cc_role__waiting_customer
+msgid "Waiting on the customer"
+msgstr "In attesa del cliente"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__classification
+msgid ""
+"What a matching ticket is classified as. A rule can only take a ticket out "
+"of support, never put one back."
+msgstr ""
+"Come viene classificato un ticket corrispondente. Una regola può solo "
+"togliere un ticket dall'assistenza, mai rimettercelo."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_helpdesk_stage__luumos_cc_role
+msgid ""
+"What this stage means to Customer Care. Solved and Cancelled count as "
+"closed. A customer reply moves a ticket out of 'Waiting on the customer' "
+"into 'In progress', and out of a closed stage into 'Reopened' (or 'In "
+"progress' when the team has no Reopened stage). Tickets left in 'Waiting on "
+"the customer' are solved automatically after the number of days set in the "
+"Helpdesk settings."
+msgstr ""
+"Il significato di questa fase per l'assistenza clienti. Risolto e Annullato "
+"contano come chiusi. Una risposta del cliente sposta un ticket da 'In attesa"
+" del cliente' a 'In corso' e da una fase chiusa a 'Riaperto' (o a 'In corso'"
+" se il team non ha una fase Riaperto). I ticket rimasti in 'In attesa del "
+"cliente' vengono risolti automaticamente dopo il numero di giorni impostato "
+"nelle impostazioni dell'Assistenza clienti."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_res_config_settings__luumos_cc_auto_identity_check
+msgid ""
+"When a ticket is matched to an order quoted by someone writing from another "
+"address, mail them the identity check right away instead of waiting for an "
+"agent to press the button."
+msgstr ""
+"Quando un ticket viene associato a un ordine citato da qualcuno che scrive "
+"da un altro indirizzo, invia subito la verifica dell'identità invece di "
+"aspettare che un operatore prema il pulsante."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__team_id
+msgid ""
+"Where matching tickets go. Leave empty to use the team marked as Non-Support"
+" Inbox."
+msgstr ""
+"Dove vanno i ticket corrispondenti. Lascia vuoto per usare il team "
+"contrassegnato come Casella non assistenza."
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_luumos_cc_noise_rule__note
+#: model:ir.model.fields,help:helpdesk_customer_care_by_luumos.field_luumos_cc_thanks_rule__note
+msgid "Why this rule exists."
+msgstr "Perché esiste questa regola."
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid "Writer (identity not confirmed)"
+msgstr "Mittente (identità non confermata)"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:ir.model.fields,field_description:helpdesk_customer_care_by_luumos.field_helpdesk_ticket__luumos_cc_reply_email
+msgid "Written From"
+msgstr "Scritto da"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:mail.template,subject:helpdesk_customer_care_by_luumos.mail_template_identity_check
+msgid "Your request {{ object.ticket_ref }}: please confirm your order"
+msgstr "La tua richiesta {{ object.ticket_ref }}: conferma il tuo ordine"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model:mail.template,subject:helpdesk_customer_care_by_luumos.mail_template_identity_failed
+msgid "Your request {{ object.ticket_ref }}: we could not confirm your order"
+msgstr ""
+"La tua richiesta {{ object.ticket_ref }}: non siamo riusciti a confermare il"
+" tuo ordine"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid "automatically"
+msgstr "automaticamente"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid "by %s"
+msgstr "da %s"
+
+#. module: helpdesk_customer_care_by_luumos
+#. odoo-python
+#: code:addons/helpdesk_customer_care_by_luumos/models/helpdesk_ticket_identity.py:0
+msgid "nothing"
+msgstr "nessuno"
+
+#. module: helpdesk_customer_care_by_luumos
+#: model_terms:ir.ui.view,arch_db:helpdesk_customer_care_by_luumos.sale_order_view_form
+msgid "open)"
+msgstr "aperti)"

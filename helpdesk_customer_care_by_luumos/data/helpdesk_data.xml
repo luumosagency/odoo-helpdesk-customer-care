@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <record id="stage_not_support" model="helpdesk.stage">
+            <field name="name">Not Support</field>
+            <field name="sequence">90</field>
+            <field name="fold" eval="True"/>
+            <field name="luumos_cc_role">cancelled</field>
+        </record>
+
+        <!-- No SLA, no rating and no address of its own: tickets arrive here
+             only by classification, and nothing here counts in the reports. -->
+        <record id="team_non_support" model="helpdesk.team">
+            <field name="name">Non-Support</field>
+            <field name="sequence">90</field>
+            <field name="use_sla" eval="False"/>
+            <field name="use_rating" eval="False"/>
+            <field name="use_alias" eval="False"/>
+            <field name="luumos_cc_is_sink" eval="True"/>
+            <field name="stage_ids" eval="[Command.set([ref('stage_not_support')])]"/>
+        </record>
+
+    </data>
+</odoo>

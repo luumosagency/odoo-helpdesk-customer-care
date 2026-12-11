@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_luumos_cc_noise_rule_user,luumos.cc.noise.rule user,model_luumos_cc_noise_rule,helpdesk.group_helpdesk_user,1,0,0,0
+access_luumos_cc_noise_rule_manager,luumos.cc.noise.rule manager,model_luumos_cc_noise_rule,helpdesk.group_helpdesk_manager,1,1,1,1
+access_luumos_cc_thanks_rule_user,luumos.cc.thanks.rule user,model_luumos_cc_thanks_rule,helpdesk.group_helpdesk_user,1,0,0,0
+access_luumos_cc_thanks_rule_manager,luumos.cc.thanks.rule manager,model_luumos_cc_thanks_rule,helpdesk.group_helpdesk_manager,1,1,1,1

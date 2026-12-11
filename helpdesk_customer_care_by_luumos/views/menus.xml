@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_luumos_cc_config" name="Customer Care"
+              parent="helpdesk.helpdesk_menu_config" sequence="30"
+              groups="helpdesk.group_helpdesk_manager">
+        <menuitem id="menu_luumos_cc_settings" action="luumos_cc_settings_action" sequence="1"/>
+        <!-- Helpdesk lists stages in debug mode only; their roles are part
+             of the setup here. -->
+        <menuitem id="menu_luumos_cc_stages" name="Stages and Roles"
+                  action="helpdesk.helpdesk_stage_action" sequence="5"/>
+        <menuitem id="menu_luumos_cc_noise_rules" action="luumos_cc_noise_rule_action" sequence="10"/>
+        <menuitem id="menu_luumos_cc_thanks_rules" action="luumos_cc_thanks_rule_action" sequence="20"/>
+    </menuitem>
+</odoo>

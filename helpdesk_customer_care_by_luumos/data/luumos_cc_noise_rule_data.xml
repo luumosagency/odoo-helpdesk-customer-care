@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <record id="noise_review_judgeme" model="luumos.cc.noise.rule">
+            <field name="name">Judge.me review notification</field>
+            <field name="sequence">2</field>
+            <field name="field_name">email_from</field>
+            <field name="match_type">endswith</field>
+            <field name="pattern">@judge.me</field>
+            <field name="classification">review</field>
+        </record>
+
+        <record id="noise_review_google" model="luumos.cc.noise.rule">
+            <field name="name">Google Business Profile review</field>
+            <field name="sequence">3</field>
+            <field name="field_name">email_from</field>
+            <field name="match_type">equals</field>
+            <field name="pattern">businessprofile-noreply@google.com</field>
+            <field name="classification">review</field>
+        </record>
+
+        <record id="noise_review_trustpilot" model="luumos.cc.noise.rule">
+            <field name="name">Trustpilot review notification</field>
+            <field name="sequence">5</field>
+            <field name="field_name">email_from</field>
+            <field name="match_type">endswith</field>
+            <field name="pattern">@trustpilot.com</field>
+            <field name="classification">review</field>
+        </record>
+
+        <record id="noise_auto_reply" model="luumos.cc.noise.rule">
+            <field name="name">Automatic reply or out of office</field>
+            <field name="sequence">20</field>
+            <field name="field_name">subject</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">^\s*(automatic reply|auto-?reply|autoreply|out of office|abwesenheit\w*|automatische antwort|réponse automatique|risposta automatica|respuesta automática)</field>
+            <field name="classification">notification</field>
+        </record>
+
+        <record id="noise_no_reply" model="luumos.cc.noise.rule">
+            <field name="name">Automated no-reply sender</field>
+            <field name="sequence">30</field>
+            <field name="field_name">email_from</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">(no[-._]?reply|do[-._]?not[-._]?reply|mailer[-._]?daemon|postmaster)@</field>
+            <field name="classification">notification</field>
+        </record>
+
+        <record id="noise_seo_outreach" model="luumos.cc.noise.rule">
+            <field name="name">SEO and backlink outreach</field>
+            <field name="sequence">40</field>
+            <field name="field_name">subject</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">(guest post|backlink|link building|seo audit|guest article|write for you)</field>
+            <field name="classification">marketing</field>
+        </record>
+
+        <record id="noise_phishing_account" model="luumos.cc.noise.rule">
+            <field name="name">Phishing: account or payment scare</field>
+            <field name="sequence">50</field>
+            <field name="field_name">subject</field>
+            <field name="match_type">regex</field>
+            <field name="pattern">(suspend(ed)? your account|verify your account|unusual (sign|log)-?in|payment (failed|declined) .{0,20}click|account will be (closed|terminated))</field>
+            <field name="classification">phishing</field>
+        </record>
+
+    </data>
+</odoo>

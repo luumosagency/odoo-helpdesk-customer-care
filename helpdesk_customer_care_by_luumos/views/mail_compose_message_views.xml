@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Translate to Customer in the full composer. Notes are not for the
+         customer, so they get no button. -->
+    <record id="mail_compose_message_view_form" model="ir.ui.view">
+        <field name="name">mail.compose.message.form.luumos.cc.translate</field>
+        <field name="model">mail.compose.message</field>
+        <field name="inherit_id" ref="mail.email_compose_message_wizard_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//footer/button[@special='cancel']" position="before">
+                <widget name="luumos_cc_translate_to_customer"
+                        invisible="model != 'helpdesk.ticket' or subtype_is_log or composition_mode != 'comment' or composition_batch"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
